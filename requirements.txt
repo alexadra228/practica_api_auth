@@ -1,0 +1,4 @@
+Flask
+mysql-connector-python
+flask-jwt-extended
+python-dotenv
